@@ -10,7 +10,7 @@ The Information Choice Batch Script is a versatile tool that allows users to acc
 
 ### Running the Script
 
-1. Download the batch file (`InformationChoice.bat`).
+1. Download the batch file (`searchinfo.bat`).
 2. Double-click on the batch file to execute it.
 3. Follow the on-screen menu to select different information options.
 
